@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 5rem; }
+body { @apply bg-ink text-text font-sans antialiased; }
+:focus-visible { outline: 2px solid #9db4ff; outline-offset: 3px; border-radius: 6px; }
+::selection { background: #9db4ff33; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
